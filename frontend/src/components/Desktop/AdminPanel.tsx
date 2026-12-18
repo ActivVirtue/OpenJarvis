@@ -35,8 +35,8 @@ interface ServerInfo {
 
 const styles: Record<string, React.CSSProperties> = {
   container: {
-    backgroundColor: '#1e1e2e',
-    color: '#cdd6f4',
+    backgroundColor: '#121214',
+    color: '#ededef',
     padding: 24,
     borderRadius: 12,
     fontFamily: 'system-ui, -apple-system, sans-serif',
@@ -46,7 +46,7 @@ const styles: Record<string, React.CSSProperties> = {
     fontSize: 20,
     fontWeight: 700,
     marginBottom: 20,
-    color: '#cdd6f4',
+    color: '#ededef',
   },
   grid: {
     display: 'grid',
@@ -55,7 +55,7 @@ const styles: Record<string, React.CSSProperties> = {
     marginBottom: 24,
   },
   card: {
-    backgroundColor: '#313244',
+    backgroundColor: '#26262b',
     borderRadius: 8,
     padding: 16,
   },
@@ -64,7 +64,7 @@ const styles: Record<string, React.CSSProperties> = {
     fontWeight: 600,
     textTransform: 'uppercase' as const,
     letterSpacing: '0.05em',
-    color: '#89b4fa',
+    color: '#ff5c5c',
     marginBottom: 12,
   },
   row: {
@@ -75,12 +75,12 @@ const styles: Record<string, React.CSSProperties> = {
   },
   label: {
     fontSize: 13,
-    color: '#a6adc8',
+    color: '#a1a1aa',
   },
   value: {
     fontSize: 13,
     fontWeight: 500,
-    color: '#cdd6f4',
+    color: '#ededef',
   },
   healthDot: {
     display: 'inline-block',
@@ -99,7 +99,7 @@ const styles: Record<string, React.CSSProperties> = {
     boxShadow: '0 0 6px #f3858866',
   },
   healthDotUnknown: {
-    backgroundColor: '#a6adc8',
+    backgroundColor: '#a1a1aa',
   },
   badge: {
     display: 'inline-block',
@@ -113,8 +113,8 @@ const styles: Record<string, React.CSSProperties> = {
     color: '#a6e3a1',
   },
   badgeFalse: {
-    backgroundColor: '#45475a',
-    color: '#a6adc8',
+    backgroundColor: '#3a3a41',
+    color: '#a1a1aa',
   },
   agentTable: {
     width: '100%',
@@ -124,16 +124,16 @@ const styles: Record<string, React.CSSProperties> = {
   th: {
     textAlign: 'left' as const,
     padding: '8px 10px',
-    borderBottom: '1px solid #45475a',
-    color: '#89b4fa',
+    borderBottom: '1px solid #3a3a41',
+    color: '#ff5c5c',
     fontWeight: 600,
     fontSize: 12,
     textTransform: 'uppercase' as const,
   },
   td: {
     padding: '8px 10px',
-    borderBottom: '1px solid #313244',
-    color: '#cdd6f4',
+    borderBottom: '1px solid #26262b',
+    color: '#ededef',
   },
   buttonGroup: {
     display: 'flex',
@@ -150,11 +150,11 @@ const styles: Record<string, React.CSSProperties> = {
   },
   startButton: {
     backgroundColor: '#a6e3a1',
-    color: '#1e1e2e',
+    color: '#121214',
   },
   stopButton: {
     backgroundColor: '#f38588',
-    color: '#1e1e2e',
+    color: '#121214',
   },
   buttonDisabled: {
     opacity: 0.5,
@@ -171,18 +171,18 @@ const styles: Record<string, React.CSSProperties> = {
   commandOutput: {
     marginTop: 12,
     padding: 12,
-    backgroundColor: '#181825',
+    backgroundColor: '#0d0d0f',
     borderRadius: 6,
     fontSize: 12,
     fontFamily: 'monospace',
-    color: '#a6adc8',
+    color: '#a1a1aa',
     maxHeight: 120,
     overflow: 'auto',
     whiteSpace: 'pre-wrap' as const,
     wordBreak: 'break-word' as const,
   },
   loading: {
-    color: '#a6adc8',
+    color: '#a1a1aa',
     textAlign: 'center' as const,
     padding: 40,
   },
@@ -431,7 +431,7 @@ export function AdminPanel({ apiUrl }: { apiUrl: string }) {
                       {agent.accepts_tools ? 'Yes' : 'No'}
                     </span>
                   </td>
-                  <td style={{ ...styles.td, color: '#a6adc8', fontSize: 12 }}>
+                  <td style={{ ...styles.td, color: '#a1a1aa', fontSize: 12 }}>
                     {agent.description || '--'}
                   </td>
                 </tr>
@@ -444,7 +444,7 @@ export function AdminPanel({ apiUrl }: { apiUrl: string }) {
       {agents.length === 0 && !loading && (
         <div style={styles.card}>
           <div style={styles.cardTitle}>Agent Registry</div>
-          <div style={{ color: '#a6adc8', fontSize: 13, padding: '8px 0' }}>
+          <div style={{ color: '#a1a1aa', fontSize: 13, padding: '8px 0' }}>
             No agents registered or server not reachable.
           </div>
         </div>

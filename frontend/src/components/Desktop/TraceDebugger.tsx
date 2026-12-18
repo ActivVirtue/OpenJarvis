@@ -47,7 +47,7 @@ interface TraceDetail {
 // ---------------------------------------------------------------------------
 
 const STEP_COLORS: Record<string, string> = {
-  route: '#89b4fa',
+  route: '#ff5c5c',
   retrieve: '#a6e3a1',
   generate: '#f9e2af',
   tool_call: '#cba6f7',
@@ -57,13 +57,13 @@ const STEP_COLORS: Record<string, string> = {
 const DEFAULT_STEP_COLOR = '#9399b2';
 
 const colors = {
-  bg: '#1e1e2e',
-  surface: '#282840',
+  bg: '#121214',
+  surface: '#1c1c21',
   surfaceHover: '#313150',
-  text: '#cdd6f4',
-  textMuted: '#a6adc8',
-  accent: '#89b4fa',
-  border: '#45475a',
+  text: '#ededef',
+  textMuted: '#a1a1aa',
+  accent: '#ff5c5c',
+  border: '#3a3a41',
   red: '#f38ba8',
 } as const;
 

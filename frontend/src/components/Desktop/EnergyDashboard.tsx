@@ -44,16 +44,16 @@ interface ChartPoint {
 // ---------------------------------------------------------------------------
 
 const colors = {
-  bg: '#1e1e2e',
-  surface: '#282840',
+  bg: '#121214',
+  surface: '#1c1c21',
   surfaceHover: '#313150',
-  text: '#cdd6f4',
-  textMuted: '#a6adc8',
-  accent: '#89b4fa',
+  text: '#ededef',
+  textMuted: '#a1a1aa',
+  accent: '#ff5c5c',
   green: '#a6e3a1',
   yellow: '#f9e2af',
   red: '#f38ba8',
-  border: '#45475a',
+  border: '#3a3a41',
 } as const;
 
 const styles: Record<string, React.CSSProperties> = {

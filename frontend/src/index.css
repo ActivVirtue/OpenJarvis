@@ -5,7 +5,7 @@
 
 /*
  * OpenJarvis design tokens.
- * Zinc/slate neutrals, blue accent. Light default, dark via class or system pref.
+ * Zinc/slate neutrals, red accent (ActivVirtue fork). Light default, dark via class or system pref.
  */
 
 @layer base {
@@ -23,10 +23,10 @@
     --color-text-tertiary: #a1a1aa;
     --color-text-inverse: #fafafa;
 
-    --color-accent: #0891b2;
-    --color-accent-hover: #0e7490;
-    --color-accent-subtle: rgba(8, 145, 178, 0.08);
-    --color-accent-glow: rgba(8, 145, 178, 0.25);
+    --color-accent: #c8102e;
+    --color-accent-hover: #a00d24;
+    --color-accent-subtle: rgba(200, 16, 46, 0.08);
+    --color-accent-glow: rgba(200, 16, 46, 0.25);
 
     --color-accent-amber: #f59e0b;
     --color-accent-amber-hover: #d97706;
@@ -34,17 +34,17 @@
     --color-accent-purple: #8b5cf6;
     --color-accent-purple-hover: #7c3aed;
     --color-accent-purple-subtle: rgba(139, 92, 246, 0.1);
-    --color-accent-blue-subtle: rgba(8, 145, 178, 0.08);
+    --color-accent-blue-subtle: rgba(200, 16, 46, 0.08);
 
     --color-success: #16a34a;
     --color-warning: #ca8a04;
-    --color-error: #dc2626;
+    --color-error: #ea580c;
 
     --color-code-bg: #f4f4f5;
     --color-input-bg: #ffffff;
     --color-input-border: #d4d4d8;
 
-    --color-user-bubble: #0891b2;
+    --color-user-bubble: #c8102e;
     --color-user-bubble-text: #ffffff;
     --color-on-accent: #ffffff;
     --color-disabled-bg: #e4e4e7;
@@ -82,10 +82,10 @@
     --color-text-tertiary: #5c5c63;
     --color-text-inverse: #0a0a0b;
 
-    --color-accent: #22d3ee;
-    --color-accent-hover: #67e8f9;
-    --color-accent-subtle: rgba(34, 211, 238, 0.1);
-    --color-accent-glow: rgba(34, 211, 238, 0.3);
+    --color-accent: #ff3b3b;
+    --color-accent-hover: #ff7070;
+    --color-accent-subtle: rgba(255, 59, 59, 0.1);
+    --color-accent-glow: rgba(255, 59, 59, 0.3);
 
     --color-accent-amber: #f5a524;
     --color-accent-amber-hover: #fbbf24;
@@ -93,24 +93,24 @@
     --color-accent-purple: #b794ff;
     --color-accent-purple-hover: #c9b0ff;
     --color-accent-purple-subtle: rgba(183, 148, 255, 0.12);
-    --color-accent-blue-subtle: rgba(79, 209, 255, 0.12);
+    --color-accent-blue-subtle: rgba(255, 59, 59, 0.12);
 
     --color-success: #3ddc97;
-    --color-warning: #f5a524;
-    --color-error: #ff6b6b;
+    --color-warning: #facc15;
+    --color-error: #ff8a3d;
 
-    --color-code-bg: #0c121a;
-    --color-input-bg: #0c121a;
-    --color-input-border: rgba(79, 209, 255, 0.12);
+    --color-code-bg: #120a0b;
+    --color-input-bg: #120a0b;
+    --color-input-border: rgba(255, 59, 59, 0.12);
 
-    --color-user-bubble: rgba(79, 209, 255, 0.14);
-    --color-user-bubble-text: #e6f1ff;
-    --color-on-accent: #070b11;
-    --color-disabled-bg: #121a24;
+    --color-user-bubble: rgba(255, 59, 59, 0.14);
+    --color-user-bubble-text: #ffecec;
+    --color-on-accent: #0b0607;
+    --color-disabled-bg: #1c1416;
 
     --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.4);
-    --shadow-md: 0 4px 14px -2px rgb(0 0 0 / 0.5), 0 0 0 1px rgba(79, 209, 255, 0.04);
-    --shadow-lg: 0 18px 40px -12px rgb(0 0 0 / 0.7), 0 0 0 1px rgba(79, 209, 255, 0.06);
+    --shadow-md: 0 4px 14px -2px rgb(0 0 0 / 0.5), 0 0 0 1px rgba(255, 59, 59, 0.04);
+    --shadow-lg: 0 18px 40px -12px rgb(0 0 0 / 0.7), 0 0 0 1px rgba(255, 59, 59, 0.06);
 
     color-scheme: dark;
   }
@@ -130,10 +130,10 @@
       --color-text-tertiary: #5c5c63;
       --color-text-inverse: #0a0a0b;
 
-      --color-accent: #22d3ee;
-      --color-accent-hover: #67e8f9;
-      --color-accent-subtle: rgba(34, 211, 238, 0.1);
-      --color-accent-glow: rgba(34, 211, 238, 0.3);
+      --color-accent: #ff3b3b;
+      --color-accent-hover: #ff7070;
+      --color-accent-subtle: rgba(255, 59, 59, 0.1);
+      --color-accent-glow: rgba(255, 59, 59, 0.3);
 
       --color-accent-amber: #f5a524;
       --color-accent-amber-hover: #fbbf24;
@@ -141,24 +141,24 @@
       --color-accent-purple: #b794ff;
       --color-accent-purple-hover: #c9b0ff;
       --color-accent-purple-subtle: rgba(183, 148, 255, 0.12);
-      --color-accent-blue-subtle: rgba(79, 209, 255, 0.12);
+      --color-accent-blue-subtle: rgba(255, 59, 59, 0.12);
 
       --color-success: #3ddc97;
-      --color-warning: #f5a524;
-      --color-error: #ff6b6b;
+      --color-warning: #facc15;
+      --color-error: #ff8a3d;
 
-      --color-code-bg: #0c121a;
-      --color-input-bg: #0c121a;
-      --color-input-border: rgba(79, 209, 255, 0.12);
+      --color-code-bg: #120a0b;
+      --color-input-bg: #120a0b;
+      --color-input-border: rgba(255, 59, 59, 0.12);
 
-      --color-user-bubble: rgba(79, 209, 255, 0.14);
-      --color-user-bubble-text: #e6f1ff;
-      --color-on-accent: #070b11;
-      --color-disabled-bg: #121a24;
+      --color-user-bubble: rgba(255, 59, 59, 0.14);
+      --color-user-bubble-text: #ffecec;
+      --color-on-accent: #0b0607;
+      --color-disabled-bg: #1c1416;
 
       --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.4);
-      --shadow-md: 0 4px 14px -2px rgb(0 0 0 / 0.5), 0 0 0 1px rgba(79, 209, 255, 0.04);
-      --shadow-lg: 0 18px 40px -12px rgb(0 0 0 / 0.7), 0 0 0 1px rgba(79, 209, 255, 0.06);
+      --shadow-md: 0 4px 14px -2px rgb(0 0 0 / 0.5), 0 0 0 1px rgba(255, 59, 59, 0.04);
+      --shadow-lg: 0 18px 40px -12px rgb(0 0 0 / 0.7), 0 0 0 1px rgba(255, 59, 59, 0.06);
 
       color-scheme: dark;
     }

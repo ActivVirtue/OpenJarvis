@@ -23,22 +23,22 @@ import { getAgentSchedule } from '../../lib/agent-schedule';
 // ---------------------------------------------------------------------------
 
 const C = {
-  bg: '#1e1e2e',
-  mantle: '#181825',
-  surface0: '#313244',
-  surface1: '#45475a',
+  bg: '#121214',
+  mantle: '#0d0d0f',
+  surface0: '#26262b',
+  surface1: '#3a3a41',
   surface2: '#585b70',
-  text: '#cdd6f4',
+  text: '#ededef',
   subtext1: '#bac2de',
-  subtext0: '#a6adc8',
+  subtext0: '#a1a1aa',
   overlay1: '#7f849c',
   overlay0: '#6c7086',
-  accent: '#89b4fa',
+  accent: '#ff5c5c',
   green: '#a6e3a1',
   red: '#f38ba8',
   peach: '#fab387',
   yellow: '#f9e2af',
-  border: '#45475a',
+  border: '#3a3a41',
 };
 
 // ---------------------------------------------------------------------------
