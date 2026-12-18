@@ -62,8 +62,8 @@ interface LearningPolicy {
 
 const styles: Record<string, React.CSSProperties> = {
   container: {
-    backgroundColor: '#1e1e2e',
-    color: '#cdd6f4',
+    backgroundColor: '#121214',
+    color: '#ededef',
     padding: 24,
     borderRadius: 12,
     fontFamily: 'system-ui, -apple-system, sans-serif',
@@ -73,7 +73,7 @@ const styles: Record<string, React.CSSProperties> = {
     fontSize: 20,
     fontWeight: 700,
     marginBottom: 20,
-    color: '#cdd6f4',
+    color: '#ededef',
   },
   grid: {
     display: 'grid',
@@ -82,7 +82,7 @@ const styles: Record<string, React.CSSProperties> = {
     marginBottom: 24,
   },
   card: {
-    backgroundColor: '#313244',
+    backgroundColor: '#26262b',
     borderRadius: 8,
     padding: 16,
   },
@@ -91,7 +91,7 @@ const styles: Record<string, React.CSSProperties> = {
     fontWeight: 600,
     textTransform: 'uppercase' as const,
     letterSpacing: '0.05em',
-    color: '#89b4fa',
+    color: '#ff5c5c',
     marginBottom: 12,
   },
   row: {
@@ -102,12 +102,12 @@ const styles: Record<string, React.CSSProperties> = {
   },
   label: {
     fontSize: 13,
-    color: '#a6adc8',
+    color: '#a1a1aa',
   },
   value: {
     fontSize: 13,
     fontWeight: 500,
-    color: '#cdd6f4',
+    color: '#ededef',
   },
   badge: {
     display: 'inline-block',
@@ -125,7 +125,7 @@ const styles: Record<string, React.CSSProperties> = {
     color: '#f38588',
   },
   chartContainer: {
-    backgroundColor: '#313244',
+    backgroundColor: '#26262b',
     borderRadius: 8,
     padding: 16,
     marginBottom: 24,
@@ -138,28 +138,28 @@ const styles: Record<string, React.CSSProperties> = {
   th: {
     textAlign: 'left' as const,
     padding: '6px 8px',
-    borderBottom: '1px solid #45475a',
-    color: '#89b4fa',
+    borderBottom: '1px solid #3a3a41',
+    color: '#ff5c5c',
     fontWeight: 600,
     fontSize: 12,
     textTransform: 'uppercase' as const,
   },
   td: {
     padding: '6px 8px',
-    borderBottom: '1px solid #313244',
-    color: '#cdd6f4',
+    borderBottom: '1px solid #26262b',
+    color: '#ededef',
   },
   weightBar: {
     height: 6,
     borderRadius: 3,
-    backgroundColor: '#45475a',
+    backgroundColor: '#3a3a41',
     overflow: 'hidden' as const,
     marginTop: 4,
   },
   weightFill: {
     height: '100%',
     borderRadius: 3,
-    backgroundColor: '#89b4fa',
+    backgroundColor: '#ff5c5c',
   },
   error: {
     color: '#f38588',
@@ -169,19 +169,19 @@ const styles: Record<string, React.CSSProperties> = {
     fontSize: 13,
   },
   loading: {
-    color: '#a6adc8',
+    color: '#a1a1aa',
     textAlign: 'center' as const,
     padding: 40,
   },
   statNumber: {
     fontSize: 28,
     fontWeight: 700,
-    color: '#89b4fa',
+    color: '#ff5c5c',
     lineHeight: 1.2,
   },
   statLabel: {
     fontSize: 12,
-    color: '#a6adc8',
+    color: '#a1a1aa',
     marginTop: 4,
   },
 };
@@ -306,51 +306,51 @@ export function LearningCurve({ apiUrl }: { apiUrl: string }) {
           <div style={styles.cardTitle}>Routing Accuracy Over Time</div>
           <ResponsiveContainer width="100%" height={280}>
             <LineChart data={chartData} margin={{ top: 8, right: 16, bottom: 8, left: 0 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#45475a" />
+              <CartesianGrid strokeDasharray="3 3" stroke="#3a3a41" />
               <XAxis
                 dataKey="time"
-                tick={{ fill: '#a6adc8', fontSize: 11 }}
-                stroke="#45475a"
+                tick={{ fill: '#a1a1aa', fontSize: 11 }}
+                stroke="#3a3a41"
               />
               <YAxis
                 yAxisId="left"
-                tick={{ fill: '#a6adc8', fontSize: 11 }}
-                stroke="#45475a"
+                tick={{ fill: '#a1a1aa', fontSize: 11 }}
+                stroke="#3a3a41"
                 label={{
                   value: 'Accuracy %',
                   angle: -90,
                   position: 'insideLeft',
-                  style: { fill: '#a6adc8', fontSize: 11 },
+                  style: { fill: '#a1a1aa', fontSize: 11 },
                 }}
               />
               <YAxis
                 yAxisId="right"
                 orientation="right"
-                tick={{ fill: '#a6adc8', fontSize: 11 }}
-                stroke="#45475a"
+                tick={{ fill: '#a1a1aa', fontSize: 11 }}
+                stroke="#3a3a41"
                 label={{
                   value: 'Latency (ms)',
                   angle: 90,
                   position: 'insideRight',
-                  style: { fill: '#a6adc8', fontSize: 11 },
+                  style: { fill: '#a1a1aa', fontSize: 11 },
                 }}
               />
               <Tooltip
                 contentStyle={{
-                  backgroundColor: '#313244',
-                  border: '1px solid #45475a',
+                  backgroundColor: '#26262b',
+                  border: '1px solid #3a3a41',
                   borderRadius: 6,
-                  color: '#cdd6f4',
+                  color: '#ededef',
                   fontSize: 12,
                 }}
               />
-              <Legend wrapperStyle={{ color: '#cdd6f4', fontSize: 12 }} />
+              <Legend wrapperStyle={{ color: '#ededef', fontSize: 12 }} />
               <Line
                 yAxisId="left"
                 type="monotone"
                 dataKey="accuracy"
                 name="Accuracy %"
-                stroke="#89b4fa"
+                stroke="#ff5c5c"
                 strokeWidth={2}
                 dot={false}
                 activeDot={{ r: 4 }}

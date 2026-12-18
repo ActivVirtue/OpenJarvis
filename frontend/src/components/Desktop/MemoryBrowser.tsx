@@ -31,8 +31,8 @@ interface MemoryStats {
 
 const styles: Record<string, React.CSSProperties> = {
   container: {
-    backgroundColor: '#1e1e2e',
-    color: '#cdd6f4',
+    backgroundColor: '#121214',
+    color: '#ededef',
     padding: 24,
     borderRadius: 12,
     fontFamily: 'system-ui, -apple-system, sans-serif',
@@ -42,7 +42,7 @@ const styles: Record<string, React.CSSProperties> = {
     fontSize: 20,
     fontWeight: 700,
     marginBottom: 20,
-    color: '#cdd6f4',
+    color: '#ededef',
   },
   searchBar: {
     display: 'flex',
@@ -53,18 +53,18 @@ const styles: Record<string, React.CSSProperties> = {
     flex: 1,
     padding: '10px 14px',
     fontSize: 14,
-    backgroundColor: '#313244',
-    border: '1px solid #45475a',
+    backgroundColor: '#26262b',
+    border: '1px solid #3a3a41',
     borderRadius: 8,
-    color: '#cdd6f4',
+    color: '#ededef',
     outline: 'none',
   },
   button: {
     padding: '10px 20px',
     fontSize: 14,
     fontWeight: 600,
-    backgroundColor: '#89b4fa',
-    color: '#1e1e2e',
+    backgroundColor: '#ff5c5c',
+    color: '#121214',
     border: 'none',
     borderRadius: 8,
     cursor: 'pointer',
@@ -81,7 +81,7 @@ const styles: Record<string, React.CSSProperties> = {
     marginBottom: 20,
   },
   statCard: {
-    backgroundColor: '#313244',
+    backgroundColor: '#26262b',
     borderRadius: 8,
     padding: 14,
     textAlign: 'center' as const,
@@ -89,12 +89,12 @@ const styles: Record<string, React.CSSProperties> = {
   statValue: {
     fontSize: 22,
     fontWeight: 700,
-    color: '#89b4fa',
+    color: '#ff5c5c',
     lineHeight: 1.2,
   },
   statLabel: {
     fontSize: 12,
-    color: '#a6adc8',
+    color: '#a1a1aa',
     marginTop: 4,
     textTransform: 'uppercase' as const,
     letterSpacing: '0.04em',
@@ -105,15 +105,15 @@ const styles: Record<string, React.CSSProperties> = {
     gap: 12,
   },
   resultCard: {
-    backgroundColor: '#313244',
+    backgroundColor: '#26262b',
     borderRadius: 8,
     padding: 16,
-    borderLeft: '3px solid #89b4fa',
+    borderLeft: '3px solid #ff5c5c',
   },
   resultContent: {
     fontSize: 14,
     lineHeight: 1.6,
-    color: '#cdd6f4',
+    color: '#ededef',
     marginBottom: 10,
     wordBreak: 'break-word' as const,
   },
@@ -128,23 +128,23 @@ const styles: Record<string, React.CSSProperties> = {
   },
   scoreLabel: {
     fontSize: 12,
-    color: '#a6adc8',
+    color: '#a1a1aa',
   },
   scoreValue: {
     fontSize: 12,
     fontWeight: 600,
-    color: '#89b4fa',
+    color: '#ff5c5c',
   },
   scoreBar: {
     height: 6,
     borderRadius: 3,
-    backgroundColor: '#45475a',
+    backgroundColor: '#3a3a41',
     overflow: 'hidden' as const,
   },
   scoreFill: {
     height: '100%',
     borderRadius: 3,
-    backgroundColor: '#89b4fa',
+    backgroundColor: '#ff5c5c',
     transition: 'width 0.3s ease',
   },
   metadataRow: {
@@ -158,13 +158,13 @@ const styles: Record<string, React.CSSProperties> = {
     padding: '2px 8px',
     borderRadius: 4,
     fontSize: 11,
-    backgroundColor: '#45475a',
-    color: '#a6adc8',
+    backgroundColor: '#3a3a41',
+    color: '#a1a1aa',
   },
   emptyState: {
     textAlign: 'center' as const,
     padding: 40,
-    color: '#a6adc8',
+    color: '#a1a1aa',
   },
   error: {
     color: '#f38588',
@@ -176,7 +176,7 @@ const styles: Record<string, React.CSSProperties> = {
   },
   resultCount: {
     fontSize: 13,
-    color: '#a6adc8',
+    color: '#a1a1aa',
     marginBottom: 12,
   },
 };

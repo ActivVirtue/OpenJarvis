@@ -43,16 +43,16 @@ interface SavingsData {
 // ---------------------------------------------------------------------------
 
 const colors = {
-  bg: '#1e1e2e',
-  surface: '#282840',
-  text: '#cdd6f4',
-  textMuted: '#a6adc8',
-  accent: '#89b4fa',
+  bg: '#121214',
+  surface: '#1c1c21',
+  text: '#ededef',
+  textMuted: '#a1a1aa',
+  accent: '#ff5c5c',
   green: '#a6e3a1',
   yellow: '#f9e2af',
   red: '#f38ba8',
   purple: '#cba6f7',
-  border: '#45475a',
+  border: '#3a3a41',
 } as const;
 
 const styles: Record<string, React.CSSProperties> = {
@@ -480,7 +480,7 @@ export function SavingsDashboard({ apiUrl }: { apiUrl: string }) {
                 padding: '8px 18px',
                 borderRadius: 8,
                 background: colors.accent,
-                color: '#1e1e2e',
+                color: '#121214',
                 fontWeight: 600,
                 fontSize: 13,
                 border: 'none',
